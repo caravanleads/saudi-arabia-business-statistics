@@ -1,76 +1,77 @@
 niche,niche_slug,companies,with_phone,with_email,with_whatsapp_or_telegram,verified_whatsapp,cities_covered,page
-Car importers,car-importers,969,960,145,372,225,3,https://caravanleads.com/car-importers-in-saudi-arabia
-Parts & tyres,auto-parts-tyres-lubricants,3070,3058,191,1328,1172,17,https://caravanleads.com/auto-parts-tyres-lubricants-in-saudi-arabia
-Car rental,car-rental-companies,1849,1838,198,915,728,14,https://caravanleads.com/car-rental-companies-in-saudi-arabia
-Heavy equipment,heavy-equipment-dealers,2123,2109,465,975,739,13,https://caravanleads.com/heavy-equipment-dealers-in-saudi-arabia
-Solar,solar-distributors-installers,299,293,93,129,83,3,https://caravanleads.com/solar-distributors-installers-in-saudi-arabia
-Timber buyers,timber-lumber-buyers,1258,1246,215,605,0,1,https://caravanleads.com/timber-lumber-buyers-in-saudi-arabia
-Tiles & sanitary,tiles-sanitary-importers,583,577,108,284,201,3,https://caravanleads.com/tiles-sanitary-importers-in-saudi-arabia
-Furniture,furniture-importers-showrooms,630,626,136,350,225,3,https://caravanleads.com/furniture-importers-showrooms-in-saudi-arabia
-Freight,freight-forwarders-customs-brokers,1838,1801,573,810,553,3,https://caravanleads.com/freight-forwarders-customs-brokers-in-saudi-arabia
-Pharma,pharma-distributors,1238,1214,303,491,344,3,https://caravanleads.com/pharma-distributors-in-saudi-arabia
-Restaurants & cafes,restaurants-cafes,1322,1277,175,508,365,3,https://caravanleads.com/restaurants-cafes-in-saudi-arabia
-Auto repair & tyres,auto-repair-tyres,8596,8572,296,3013,2748,17,https://caravanleads.com/auto-repair-tyres-in-saudi-arabia
-Medical equipment,medical-equipment-clinics,1643,1632,478,813,424,3,https://caravanleads.com/medical-equipment-clinics-in-saudi-arabia
-Building contractors,building-contractors,3089,3031,1238,1177,654,3,https://caravanleads.com/building-contractors-in-saudi-arabia
-Factories,factories-manufacturers,946,932,409,375,214,3,https://caravanleads.com/factories-manufacturers-in-saudi-arabia
+Auto repair & tyres,auto-repair-tyres,8596,8572,298,3014,2748,17,https://caravanleads.com/auto-repair-tyres-in-saudi-arabia
+Building contractors,building-contractors,3089,3031,1238,1223,700,3,https://caravanleads.com/building-contractors-in-saudi-arabia
+Parts & tyres,auto-parts-tyres-lubricants,3070,3058,194,1328,1172,17,https://caravanleads.com/auto-parts-tyres-lubricants-in-saudi-arabia
 Advertising agencies,advertising-agencies,2709,2621,981,684,1,3,https://caravanleads.com/advertising-agencies-in-saudi-arabia
-Building materials,building-materials,1989,1978,440,835,612,3,https://caravanleads.com/building-materials-in-saudi-arabia
-Fashion & apparel,fashion-apparel,719,704,57,72,18,3,https://caravanleads.com/fashion-apparel-in-saudi-arabia
-Travel agencies,travel-agencies,1894,1869,413,718,384,3,https://caravanleads.com/travel-agencies-in-saudi-arabia
-Warehouses & 3PL,warehouses-3pl,1354,1328,343,552,340,3,https://caravanleads.com/warehouses-3pl-in-saudi-arabia
-Fit-out & MEP,fit-out-mep,1978,1957,691,501,2,3,https://caravanleads.com/fit-out-mep-in-saudi-arabia
-Car wash & detailing,car-wash-detailing,2166,2143,157,1098,956,3,https://caravanleads.com/car-wash-detailing-in-saudi-arabia
-Textiles & uniforms,textiles-uniforms,1192,1177,62,71,0,3,https://caravanleads.com/textiles-uniforms-in-saudi-arabia
-Interior design & decor,interior-design-decor,2094,2077,296,1153,867,3,https://caravanleads.com/interior-design-decor-in-saudi-arabia
-Supermarkets & groceries,supermarkets-groceries,655,648,29,120,95,3,https://caravanleads.com/supermarkets-groceries-in-saudi-arabia
-Beauty salons & spas,beauty-salons-spas,1462,1449,79,483,343,3,https://caravanleads.com/beauty-salons-spas-in-saudi-arabia
-Metal fabrication,metal-fabrication-glass,1161,1151,228,530,424,3,https://caravanleads.com/metal-fabrication-glass-in-saudi-arabia
-Packaging & printing,packaging-printing,1032,1023,256,617,464,3,https://caravanleads.com/packaging-printing-in-saudi-arabia
-Perfume & oud,perfume-oud,1128,1113,247,543,320,3,https://caravanleads.com/perfume-oud-in-saudi-arabia
-Computers & IT hardware,computers-it-hardware,189,188,51,90,59,2,https://caravanleads.com/computers-it-hardware-in-saudi-arabia
-IT companies,it-companies,1120,1095,594,587,227,3,https://caravanleads.com/it-companies-in-saudi-arabia
-Hotels & apartments,hotels-apartments,954,949,150,394,306,3,https://caravanleads.com/hotels-apartments-in-saudi-arabia
-Fitness & sports clubs,fitness-sports-clubs,1084,1055,160,650,512,3,https://caravanleads.com/fitness-sports-clubs-in-saudi-arabia
-Property services,property-services,1686,1661,380,896,581,3,https://caravanleads.com/property-services-in-saudi-arabia
-Company setup & PRO,company-setup-pro,1080,1065,396,631,343,3,https://caravanleads.com/company-setup-pro-in-saudi-arabia
-Telecom,telecom,377,368,157,72,20,3,https://caravanleads.com/telecom-in-saudi-arabia
-Laundry & dry cleaning,laundry-dry-cleaning,984,978,51,388,333,3,https://caravanleads.com/laundry-dry-cleaning-in-saudi-arabia
-Car dealers,car-dealers,1980,1975,166,656,487,13,https://caravanleads.com/car-dealers-in-saudi-arabia
-Electrical,electrical-lighting-wholesale,707,703,152,308,209,3,https://caravanleads.com/electrical-lighting-wholesale-in-saudi-arabia
-Food & FMCG,food-fmcg,744,733,178,293,213,3,https://caravanleads.com/food-fmcg-in-saudi-arabia
-Engineering consultants,engineering-consultants,1664,1632,730,384,1,3,https://caravanleads.com/engineering-consultants-in-saudi-arabia
-Events & exhibitions,events-exhibitions,1429,1399,439,295,0,3,https://caravanleads.com/events-exhibitions-in-saudi-arabia
-Joinery & kitchens,joinery-kitchens,1263,1257,178,710,570,3,https://caravanleads.com/joinery-kitchens-in-saudi-arabia
-Facility management,facility-management-cleaning,734,725,214,423,215,3,https://caravanleads.com/facility-management-cleaning-in-saudi-arabia
-Footwear & leather goods,footwear-leather-goods,352,345,49,157,113,3,https://caravanleads.com/footwear-leather-goods-in-saudi-arabia
-Bakeries & sweets,bakeries-sweets,864,843,59,413,350,3,https://caravanleads.com/bakeries-sweets-in-saudi-arabia
-Water treatment,water-treatment,1026,1020,167,546,427,3,https://caravanleads.com/water-treatment-in-saudi-arabia
-Electronics & appliances,electronics-appliances,799,794,180,360,251,3,https://caravanleads.com/electronics-appliances-in-saudi-arabia
-Jewellery & watches,jewellery-watches,777,760,90,347,255,3,https://caravanleads.com/jewellery-watches-in-saudi-arabia
-Corporate gifts,corporate-gifts-flowers,1416,1394,204,968,790,3,https://caravanleads.com/corporate-gifts-flowers-in-saudi-arabia
-Plastics & polymers,plastics-polymers,204,199,41,20,1,1,https://caravanleads.com/plastics-polymers-in-saudi-arabia
+Interior design & decor,interior-design-decor,2660,2639,354,1423,1105,3,https://caravanleads.com/interior-design-decor-in-saudi-arabia
 Auto electrics & audio,auto-electrics-audio,2222,2213,99,881,784,15,https://caravanleads.com/auto-electrics-audio-in-saudi-arabia
-Training centres,training-centres,1105,1071,483,660,350,3,https://caravanleads.com/training-centres-in-saudi-arabia
-Recruitment & staffing,recruitment-staffing,999,981,398,509,221,3,https://caravanleads.com/recruitment-staffing-in-saudi-arabia
-Stationery,stationery-office-equipment,708,705,115,358,285,3,https://caravanleads.com/stationery-office-equipment-in-saudi-arabia
-Coffee,coffee,851,788,156,462,357,3,https://caravanleads.com/coffee-in-saudi-arabia
-Lubricants,lubricants,1012,1002,114,409,340,8,https://caravanleads.com/lubricants-in-saudi-arabia
-Beverages,beverages,74,71,9,3,0,0,https://caravanleads.com/beverages-in-saudi-arabia
-Opticians,opticians,672,666,60,293,235,3,https://caravanleads.com/opticians-in-saudi-arabia
-Cosmetics,cosmetics,410,400,74,77,1,3,https://caravanleads.com/cosmetics-in-saudi-arabia
-Generators & UPS,generators-ups,472,470,164,227,147,3,https://caravanleads.com/generators-ups-in-saudi-arabia
-Machine shops & CNC,machine-shops-cnc,881,875,111,352,307,3,https://caravanleads.com/machine-shops-cnc-in-saudi-arabia
-Scrap metal & recycling,scrap-metal-recycling,348,347,88,168,102,3,https://caravanleads.com/scrap-metal-recycling-in-saudi-arabia
-Pet shops & vets,pet-shops-vets,554,549,65,325,261,3,https://caravanleads.com/pet-shops-vets-in-saudi-arabia
-Real estate developers,real-estate-developers,931,910,321,459,247,3,https://caravanleads.com/real-estate-developers-in-saudi-arabia
-Sporting goods,sporting-goods,203,200,55,98,61,3,https://caravanleads.com/sporting-goods-in-saudi-arabia
+Car wash & detailing,car-wash-detailing,2166,2143,157,1098,956,3,https://caravanleads.com/car-wash-detailing-in-saudi-arabia
+Heavy equipment,heavy-equipment-dealers,2123,2109,465,975,739,13,https://caravanleads.com/heavy-equipment-dealers-in-saudi-arabia
+Textiles & uniforms,textiles-uniforms,2032,2013,84,94,0,3,https://caravanleads.com/textiles-uniforms-in-saudi-arabia
+Building materials,building-materials,1989,1978,440,835,612,3,https://caravanleads.com/building-materials-in-saudi-arabia
+Car dealers,car-dealers,1980,1975,166,656,487,13,https://caravanleads.com/car-dealers-in-saudi-arabia
+Fit-out & MEP,fit-out-mep,1978,1957,691,501,2,3,https://caravanleads.com/fit-out-mep-in-saudi-arabia
+Fashion & apparel,fashion-apparel,1942,1909,187,198,17,3,https://caravanleads.com/fashion-apparel-in-saudi-arabia
+Travel agencies,travel-agencies,1894,1869,413,718,384,3,https://caravanleads.com/travel-agencies-in-saudi-arabia
+Car rental,car-rental-companies,1849,1838,198,915,728,14,https://caravanleads.com/car-rental-companies-in-saudi-arabia
+Freight,freight-forwarders-customs-brokers,1838,1801,573,810,554,3,https://caravanleads.com/freight-forwarders-customs-brokers-in-saudi-arabia
+Property services,property-services,1686,1661,380,896,581,3,https://caravanleads.com/property-services-in-saudi-arabia
+Engineering consultants,engineering-consultants,1664,1632,730,384,1,3,https://caravanleads.com/engineering-consultants-in-saudi-arabia
+Medical equipment,medical-equipment-clinics,1643,1632,478,813,424,3,https://caravanleads.com/medical-equipment-clinics-in-saudi-arabia
+Beauty salons & spas,beauty-salons-spas,1462,1449,79,484,344,3,https://caravanleads.com/beauty-salons-spas-in-saudi-arabia
+Joinery & kitchens,joinery-kitchens,1439,1432,203,814,649,3,https://caravanleads.com/joinery-kitchens-in-saudi-arabia
+Events & exhibitions,events-exhibitions,1429,1399,439,295,0,3,https://caravanleads.com/events-exhibitions-in-saudi-arabia
+Corporate gifts,corporate-gifts-flowers,1416,1394,204,968,790,3,https://caravanleads.com/corporate-gifts-flowers-in-saudi-arabia
+Warehouses & 3PL,warehouses-3pl,1354,1328,343,552,340,3,https://caravanleads.com/warehouses-3pl-in-saudi-arabia
 Car accessories,car-accessories-batteries,1335,1328,45,553,508,12,https://caravanleads.com/car-accessories-batteries-in-saudi-arabia
-Trucking & transport,trucking-transport,750,747,178,385,223,3,https://caravanleads.com/trucking-transport-in-saudi-arabia
-Concrete & blocks,concrete-blocks,314,311,100,146,96,3,https://caravanleads.com/concrete-blocks-in-saudi-arabia
+Restaurants & cafes,restaurants-cafes,1322,1277,174,508,365,3,https://caravanleads.com/restaurants-cafes-in-saudi-arabia
+Timber buyers,timber-lumber-buyers,1258,1246,215,605,0,0,https://caravanleads.com/timber-lumber-buyers-in-saudi-arabia
+Pharma,pharma-distributors,1238,1214,303,491,344,3,https://caravanleads.com/pharma-distributors-in-saudi-arabia
+Metal fabrication,metal-fabrication-glass,1161,1151,228,530,424,3,https://caravanleads.com/metal-fabrication-glass-in-saudi-arabia
+Perfume & oud,perfume-oud,1128,1113,247,543,324,3,https://caravanleads.com/perfume-oud-in-saudi-arabia
+IT companies,it-companies,1120,1095,594,642,285,3,https://caravanleads.com/it-companies-in-saudi-arabia
+Training centres,training-centres,1105,1071,483,660,350,3,https://caravanleads.com/training-centres-in-saudi-arabia
 Used auto parts,used-auto-parts,1095,1091,72,437,357,11,https://caravanleads.com/used-auto-parts-in-saudi-arabia
+Fitness & sports clubs,fitness-sports-clubs,1084,1055,160,651,513,3,https://caravanleads.com/fitness-sports-clubs-in-saudi-arabia
+Company setup & PRO,company-setup-pro,1080,1065,396,631,343,3,https://caravanleads.com/company-setup-pro-in-saudi-arabia
+Packaging & printing,packaging-printing,1032,1023,256,617,464,3,https://caravanleads.com/packaging-printing-in-saudi-arabia
+Water treatment,water-treatment,1026,1020,167,546,427,3,https://caravanleads.com/water-treatment-in-saudi-arabia
 Truck parts,truck-parts,1016,1015,100,410,339,7,https://caravanleads.com/truck-parts-in-saudi-arabia
+Lubricants,lubricants,1012,1002,114,409,340,8,https://caravanleads.com/lubricants-in-saudi-arabia
+Recruitment & staffing,recruitment-staffing,999,981,398,521,233,3,https://caravanleads.com/recruitment-staffing-in-saudi-arabia
+Laundry & dry cleaning,laundry-dry-cleaning,984,978,51,388,333,3,https://caravanleads.com/laundry-dry-cleaning-in-saudi-arabia
+Car importers,car-importers,969,960,145,372,225,3,https://caravanleads.com/car-importers-in-saudi-arabia
+Hotels & apartments,hotels-apartments,954,949,150,394,306,3,https://caravanleads.com/hotels-apartments-in-saudi-arabia
+Factories,factories-manufacturers,946,932,409,375,214,3,https://caravanleads.com/factories-manufacturers-in-saudi-arabia
+Real estate developers,real-estate-developers,931,910,321,459,247,3,https://caravanleads.com/real-estate-developers-in-saudi-arabia
+Machine shops & CNC,machine-shops-cnc,881,875,111,352,307,3,https://caravanleads.com/machine-shops-cnc-in-saudi-arabia
+Bakeries & sweets,bakeries-sweets,864,843,59,431,368,3,https://caravanleads.com/bakeries-sweets-in-saudi-arabia
+Coffee,coffee,851,788,156,462,357,3,https://caravanleads.com/coffee-in-saudi-arabia
+Electronics & appliances,electronics-appliances,799,794,180,360,251,3,https://caravanleads.com/electronics-appliances-in-saudi-arabia
+Jewellery & watches,jewellery-watches,777,760,90,348,256,3,https://caravanleads.com/jewellery-watches-in-saudi-arabia
+Trucking & transport,trucking-transport,750,747,178,385,223,3,https://caravanleads.com/trucking-transport-in-saudi-arabia
+Food & FMCG,food-fmcg,744,733,178,293,213,3,https://caravanleads.com/food-fmcg-in-saudi-arabia
+Facility management,facility-management-cleaning,734,725,214,423,215,3,https://caravanleads.com/facility-management-cleaning-in-saudi-arabia
+Stationery,stationery-office-equipment,708,705,115,358,285,3,https://caravanleads.com/stationery-office-equipment-in-saudi-arabia
+Electrical,electrical-lighting-wholesale,707,703,152,308,209,3,https://caravanleads.com/electrical-lighting-wholesale-in-saudi-arabia
+Opticians,opticians,672,666,60,293,235,3,https://caravanleads.com/opticians-in-saudi-arabia
+Supermarkets & groceries,supermarkets-groceries,655,648,29,216,191,3,https://caravanleads.com/supermarkets-groceries-in-saudi-arabia
+Fruit,fruit-vegetable-wholesale,654,643,62,269,228,3,https://caravanleads.com/fruit-vegetable-wholesale-in-saudi-arabia
+Furniture,furniture-importers-showrooms,630,626,136,350,225,3,https://caravanleads.com/furniture-importers-showrooms-in-saudi-arabia
+Hospitality supplies,hospitality-supplies,598,586,117,90,0,3,https://caravanleads.com/hospitality-supplies-in-saudi-arabia
+Tiles & sanitary,tiles-sanitary-importers,583,577,108,284,201,3,https://caravanleads.com/tiles-sanitary-importers-in-saudi-arabia
+Pet shops & vets,pet-shops-vets,554,549,65,325,261,3,https://caravanleads.com/pet-shops-vets-in-saudi-arabia
 Car exporters,car-exporters,544,541,133,268,166,4,https://caravanleads.com/car-exporters-in-saudi-arabia
-Oil & gas equipment,oil-gas-equipment,216,207,125,63,23,2,https://caravanleads.com/oil-gas-equipment-in-saudi-arabia
 Lifts & escalators,lifts-escalators,513,510,165,311,193,3,https://caravanleads.com/lifts-escalators-in-saudi-arabia
-Hospitality supplies,hospitality-supplies,140,139,33,26,0,2,https://caravanleads.com/hospitality-supplies-in-saudi-arabia
+Generators & UPS,generators-ups,472,470,164,227,147,3,https://caravanleads.com/generators-ups-in-saudi-arabia
+Cosmetics,cosmetics,410,400,74,131,59,3,https://caravanleads.com/cosmetics-in-saudi-arabia
+Telecom,telecom,381,372,158,159,98,3,https://caravanleads.com/telecom-in-saudi-arabia
+Footwear & leather goods,footwear-leather-goods,352,345,49,157,113,3,https://caravanleads.com/footwear-leather-goods-in-saudi-arabia
+Scrap metal & recycling,scrap-metal-recycling,348,347,88,168,102,3,https://caravanleads.com/scrap-metal-recycling-in-saudi-arabia
+Concrete & blocks,concrete-blocks,314,311,100,146,96,3,https://caravanleads.com/concrete-blocks-in-saudi-arabia
+Solar,solar-distributors-installers,299,293,93,129,83,3,https://caravanleads.com/solar-distributors-installers-in-saudi-arabia
+Plastics & polymers,plastics-polymers,242,237,44,94,71,1,https://caravanleads.com/plastics-polymers-in-saudi-arabia
+Oil & gas equipment,oil-gas-equipment,216,207,125,68,28,2,https://caravanleads.com/oil-gas-equipment-in-saudi-arabia
+Sporting goods,sporting-goods,203,200,55,98,61,3,https://caravanleads.com/sporting-goods-in-saudi-arabia
+Computers & IT hardware,computers-it-hardware,192,191,54,102,67,2,https://caravanleads.com/computers-it-hardware-in-saudi-arabia
+Beverages,beverages,79,76,9,28,24,0,https://caravanleads.com/beverages-in-saudi-arabia

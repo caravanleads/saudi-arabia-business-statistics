@@ -8,6 +8,10 @@ A compact statistics set for market sizing in the Kingdom of Saudi Arabia: **93,
 
 **Largest niches:** auto repair and tyres 8,596, building contractors 3,089, auto parts and tyres 3,070, advertising agencies 2,709, interior design and decor 2,660, auto electrics and audio 2,222.
 
+## Exporting to Saudi Arabia?
+
+See [how to find Saudi buyers for your product](https://caravanleads.com/find-buyers): [food and everyday goods](https://caravanleads.com/find-buyers#food), [solar equipment](https://caravanleads.com/find-buyers#solar), [building materials](https://caravanleads.com/find-buyers#building-materials).
+
 ## Files
 
 - `companies_by_niche.csv`: one row per niche, with contact coverage and the page on the site.

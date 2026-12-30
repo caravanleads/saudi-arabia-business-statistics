@@ -2,7 +2,7 @@
 
 A compact statistics set for market sizing in the Kingdom of Saudi Arabia: **99,157 companies across 94 niches** in the Caravan Leads catalogue (collected October to December 2026). Numbers only, no contact details.
 
-**Contact coverage:** 98,856 records have a phone number, 18,284 an email, 43,608 WhatsApp or Telegram, and 31,693 WhatsApp numbers are marked verified. Email is much rarer than in the UAE, so WhatsApp and phone are the practical channels.
+**Contact coverage:** 98,856 records have a phone number, 18,284 an email, 47,001 WhatsApp or Telegram, and 36,364 WhatsApp numbers are marked verified. Email is much rarer than in the UAE, so WhatsApp and phone are the practical channels.
 
 **By city (companies counted once per niche):** Riyadh 38,137, Jeddah 23,917, Dammam 22,252, Medina 1,428, Buraidah 1,355, Mecca 1,335, Al Ahsa 1,175.
 
